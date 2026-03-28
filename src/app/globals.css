@@ -48,79 +48,91 @@
 }
 
 :root {
-  --background: oklch(0.985 0 0); /* Cool Slate 50 */
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
+  /* Adapted from CurlWorkout App Premium aesthetics */
+  --gradient-start: #fdf6f4;
+  --gradient-end: #f5f5f5;
+
+  --background: #f8f8f8;
+  --foreground: #1a1a1e;
   
-  /* Primary Teal / Blue colors suitable for medical software */
-  --primary: oklch(0.55 0.15 230); 
-  --primary-foreground: oklch(0.985 0 0);
+  --card: #ffffff;
+  --card-foreground: #1a1a1e;
   
-  --secondary: oklch(0.96 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.95 0 0);
-  --muted-foreground: oklch(0.45 0 0);
-  --accent: oklch(0.96 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.9 0 0);
-  --input: oklch(0.9 0 0);
-  --ring: oklch(0.55 0.15 230);
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1e;
   
-  --chart-1: oklch(0.65 0.15 240);
-  --chart-2: oklch(0.7 0.12 210);
-  --chart-3: oklch(0.6 0.14 180);
-  --chart-4: oklch(0.6 0.12 300);
-  --chart-5: oklch(0.8 0.1 270);
+  --primary: #1a1a1e;
+  --primary-foreground: #f8f8f8;
   
-  --radius: 0.5rem;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #1a1a1e;
   
-  --sidebar: oklch(1 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.55 0.15 230);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.96 0 0);
-  --sidebar-accent-foreground: oklch(0.145 0 0);
-  --sidebar-border: oklch(0.9 0 0);
-  --sidebar-ring: oklch(0.55 0.15 230);
+  --muted: #f8f8f8;
+  --muted-foreground: #6b6b6b;
+  
+  --accent: #fdf6f4;
+  --accent-foreground: #1a1a1e;
+  
+  --destructive: #de7c60; /* Peach */
+  
+  --border: #e8e8e8;
+  --input: #f0f0f0;
+  --ring: #1a1a1e;
+  
+  --chart-1: #de7c60; /* Peach */
+  --chart-2: #86868b; /* Charcoal */
+  --chart-3: #1a1a1e;
+  --chart-4: #f7ddd3;
+  --chart-5: #0ea5e9;
+  
+  --radius: 1rem;
+  
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1a1e;
+  --sidebar-primary: #1a1a1e;
+  --sidebar-primary-foreground: #f8f8f8;
+  --sidebar-accent: #f5f5f5;
+  --sidebar-accent-foreground: #1a1a1e;
+  --sidebar-border: #e8e8e8;
+  --sidebar-ring: #1a1a1e;
 }
 
 .dark {
-  /* Keeping dark variables just in case a switch is added later, but standardizing them */
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.809 0.105 251.813);
-  --chart-2: oklch(0.623 0.214 259.815);
-  --chart-3: oklch(0.546 0.245 262.881);
-  --chart-4: oklch(0.488 0.243 264.376);
-  --chart-5: oklch(0.424 0.199 265.638);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --gradient-start: #1f1f23;
+  --gradient-end: #0f0f11;
+  --background: #141416;
+  --foreground: #fafafa;
+  --card: #1e1e22;
+  --card-foreground: #fafafa;
+  --popover: #1e1e22;
+  --popover-foreground: #fafafa;
+  --primary: #fafafa;
+  --primary-foreground: #1a1a1e;
+  --secondary: #2a2a2e;
+  --secondary-foreground: #fafafa;
+  --muted: #1e1e22;
+  --muted-foreground: #a0a0a0;
+  --accent: #2a2a2e;
+  --accent-foreground: #fafafa;
+  --destructive: #aa4633;
+  --border: #3a3a3e;
+  --input: #2a2a2e;
+  --ring: #fafafa;
+  
+  --chart-1: #cb5a40;
+  --chart-2: #6b6b70;
+  --chart-3: #fafafa;
+  --chart-4: #8c3b2e;
+  --chart-5: #0284c7;
+
+  --sidebar: #1e1e22;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #fafafa;
+  --sidebar-primary-foreground: #141416;
+  --sidebar-accent: #2a2a2e;
+  --sidebar-accent-foreground: #fafafa;
+  --sidebar-border: #3a3a3e;
+  --sidebar-ring: #fafafa;
 }
 
 @layer base {
@@ -148,9 +160,13 @@
     @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
   }
   
-  /* Redefining glass-card to a standard modern clean card for a medical UI */
+  /* Redefining glass-card to a standard modern clean card */
   .glass-card {
-    @apply bg-white border border-slate-200/60 shadow-sm rounded-xl;
+    @apply bg-card border border-border shadow-sm rounded-2xl;
+  }
+  
+  .bg-gradient-app {
+    background: linear-gradient(180deg, var(--gradient-start) 0%, var(--background) 100%);
   }
   
   /* Keeping class name for compatibility but removing the neon effect */

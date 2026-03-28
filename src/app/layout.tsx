@@ -1,10 +1,32 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+const sfPro = localFont({
+  src: [
+    {
+      path: "../../public/fonts/SF-Pro-Display-Regular.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/SF-Pro-Display-Medium.otf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/SF-Pro-Display-Semibold.otf",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/SF-Pro-Display-Bold.otf",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-inter", // mapped to --font-inter to inject SF-Pro where Inter was
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -20,7 +42,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="light">
       <body
-        className={`${inter.variable} font-sans antialiased text-slate-800 bg-slate-50`}
+        className={`${sfPro.variable} font-sans antialiased text-slate-800 bg-gradient-app`}
       >
         {children}
       </body>
